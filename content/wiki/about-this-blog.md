@@ -33,4 +33,16 @@ Otherwise, here's the rough stack of this blog (the tl;dr):
 * Theme: [srplife_theme, by yours truly](https://github.com/RdrSeraphim/srplife_theme)
 * Management: [blogcli](https://github.com/RdrSeraphim/blogcli) and [neovim](https://neovim.io) ([setup](https://github.com/RdrSeraphim/kickstart.nvim))
 
+### Copyrights
 
+For licenses on various pieces and tools used with this blog, see their relevant repositories for `LICENSE`s.
+
+All prose on this blog, including the wiki, is licensed under <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;"> [Creative Commons Attribution 4.0 International (or CC-BY)](https://creativecommons.org/licenses/by/4.0/). All code written within prose should be generally considered available under the terms of the [WTFPL](https://www.wtfpl.net/about/) unless sourced from a project with an established license - do your due diligence.
+
+### AI Disclosure
+
+While this blog, the theme, and any tooling I use in the development thereof includes AI-assisted contributions, none of my written content is produced, generated, edited, or in any way filtered through AI. I am not someone opposed wholesale to AI, but I'm not writing anything for the goal of having simply written something or to warrant any sort of material gain.
+
+Additionally, the usage of LLMs against this blog is prohibited, regulated by [robots.txt](https://srp.life/robots.txt). Naturally, this does not stop every LLM, but it'll stop the honest ones.
+
+[^1]: Or at least they haven't charged me for it yet.
