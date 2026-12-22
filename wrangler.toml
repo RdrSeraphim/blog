@@ -2,12 +2,12 @@ compatibility_date = "2024-03-01"
 name               = "blog"
 
 [assets]
-directory = "./public"
-"not_found_handling" = "404-page" 
+directory            = "./public"
+"not_found_handling" = "404-page"
 
 [build]
 command = "npm run build"
 
 [vars]
-HUGO_VERSION = "0.164.0"
+HUGO_VERSION = "0.172.4"
 NODE_VERSION = "24"
