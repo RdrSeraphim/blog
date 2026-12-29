@@ -43,13 +43,17 @@ I love you.
 
 Dada (but in rare occasions, "Daddy")
 
-{{< gallery >}}
-  {{< gallery-row src1="./0.jpg" src2="./1.jpg" src3="./2.jpg" >}}
-  {{< gallery-row src1="./3.jpg" src2="./4.jpg" src3="./5.jpg" >}}
-  {{< gallery-row src1="./6.jpg" src2="./7.jpg" src3="./8.jpg" >}}
-  {{< gallery-row src1="./9.jpg" src2="./10.jpg" >}}
-  {{< gallery-row src1="./11.jpg" src2="./12.jpg" >}}
-{{< /gallery >}}
+:::gallery
+![](./0.jpg) ![](./1.jpg) ![](./2.jpg)
+
+![](./3.jpg) ![](./4.jpg) ![](./5.jpg)
+
+![](./6.jpg) ![](./7.jpg) ![](./8.jpg)
+
+![](./9.jpg) ![](./10.jpg)
+
+![](./11.jpg) ![](./12.jpg)
+:::
 
 [^1]: Weather Underground, Bishop Intl. Airport Weather History, [https://archive.is/9aj3d](https://archive.is/9aj3d)
 [^2]: Wholly paradoxical to the chaos of having an infant scrambling through the house on a mission to eat any food-shaped item in sight.

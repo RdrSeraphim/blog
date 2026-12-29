@@ -4,12 +4,15 @@ lastmod = 2025-09-23T03:12:00.000Z
 title = 'Reflection: Age & Legacy (pt. 3)'
 draft = false
 slug = 'reflection-age-and-legacy-pt-3'
-t = ['Vocations', 'Spiritual Life', 'Reflection: Age & Legacy']
+t = ['Vocations', 'Spiritual Life']
 cover = '/c6ac2fcc-d85d-4349-918d-7db8915d3c4d_1920x1475-jpeg-2.jpg'
 summary = '"Indeed all was vanity and grasping for the wind. There was no profit under the sun." - Ecclesiastes 2:11b'
+series = ["Reflection: Age and Legacy"]
 +++
 
-{{% callout emoji="💡" %}} This is the third and final entry of [a series of introspective posts](/t/reflection-age-legacy/) intended as a primarily therapeutic endeavor. Given the intent to initially provide one cohesive article, these subsequent entries are continuations of thought in the previous entries.{{% /callout %}}
+:::callout{emoji="💡"}
+This is the third and final entry of [a series of introspective posts](/series/reflection-age-and-legacy/) intended as a primarily therapeutic endeavor. Given the intent to initially provide one cohesive article, these subsequent entries are continuations of thought in the previous entries.
+:::
 
 While I’ve covered the broader changes this past year has brought into my life and provided context to the previous 10 years to explain how it is relatively dramatic for someone with a [neurodevelopmental disorder](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder), I have glossed over many struggles and hardships I’ve faced. This includes many that exist today, whether pre-existing or otherwise, as I’ve mentioned in the first entry. Some might be more relevant to this reflection, but I wish to set a boundary for things I air out to the world. Not to deny them of their real influence nor to be secretive about my struggles—many of which I have already spoken about publicly, at least to some who would be reading this—but I have another reason…
 

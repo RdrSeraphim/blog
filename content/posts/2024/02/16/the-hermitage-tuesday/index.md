@@ -4,8 +4,9 @@ lastmod = 2025-09-23T03:12:26.000Z
 title = 'The Hermitage: Tuesday'
 draft = false
 slug = 'the-hermitage-tuesday'
-t = ['Hermitage Trip 2024', 'Orthodoxy']
+t = ['Orthodoxy']
 summary = 'Grace wielded not a two-edged sword, but one with three edges against the foe: a single blade forged in heaven and sharpened with threefold might, which ever fighteth for the one thrice-radiant Godhead.'
+series = ["Hermitage Trip 2024"]
 +++
 
 It snowed! A lot! Apparently Fenton got nearly 5 inches, we’re a bit less it seems. I also slept without any leg cramps! Matins was good (did I mention I love matins?) but I found some of the verses today very good:

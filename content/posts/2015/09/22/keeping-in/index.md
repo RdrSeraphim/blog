@@ -10,9 +10,9 @@ summary = 'You know... like the opposite of dropping out.'
 
 It's been a long 3 months since I've updated on all this education stuff. When I wrote the post, I had reached my low point and I wasn't sure where I was headed afterwards.
 
-{{% callout emoji=💡 %}}
+:::callout{emoji="💡"}
 This post was written when I was 16 years old, you can do the math how long ago that was. As such, a lot of the writing style is representative of that. This post was actually edited to redact the expletives that I had used colloquially, as much as I endorse the idea of being true to myself at the time - I’d like to keep things professional.
-{{% /callout %}}
+:::
 
 **But now, I'm back.**
 

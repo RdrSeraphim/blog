@@ -12,9 +12,9 @@ cover_alt = "'Still Life with a Skull and a Writing Quill' by Pieter Claesz (162
 
 A couple weeks ago, I started keeping a journal.
 
-{{% callout emoji="✋" %}}
+:::callout{emoji="✋"}
 I need to be upfront in that while, yes, I too was enamored by folks and influencers who have these supposed hyper-optimized, productivity-exploding journaling practices, this isn't what I'm doing – nor would I endorse that as a useful practice for most folks.
-{{% /callout %}}
+:::
 
 Like some folks, I happened to stumble upon a [video by a prop-designing fella named Perry Daniels](https://www.youtube.com/watch?v=_QVYfPnNOg4) where he sets forth a (not necessarily novel) framework for journaling. He's no productivity influencer, by the looks of it, and I never watched a video from him before, which means he's arguably more qualified than channels that might lean toward obsession about productivity hacks and systems and yadda, yadda, yadda.
 
@@ -65,9 +65,9 @@ I also put a lot of value into finding a pen that feels right. I'm a heavy-hande
 
 My point being: writing is only as fun as it feels - so make sure you got materials that are conducive to you writing. Don't let bad pens or less preferable notebooks get in the way of actually writing, but consider being modest too.
 
-{{% callout %}}
+:::callout
 Update (2026-08-08): Since this post, I bought a TWSBI ECO fountain pen with Pilot kon-peki ink and have fallen in love. Maybe more on this in a future post.
-{{% /callout %}}
+:::
 
 ---
 

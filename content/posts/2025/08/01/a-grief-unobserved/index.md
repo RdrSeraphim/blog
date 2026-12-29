@@ -9,7 +9,7 @@ cover = 'https://images.unsplash.com/photo-1621463359611-dad1655c2696?crop=entro
 summary = '"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away." - Revelation 21:4 (KJV)'
 +++
 
-{{% yt jTJHEuH-RCE %}}Some mood-setting, if you'd like.{{% /yt %}}
+::yt[Some mood-setting, if you'd like.]{id="jTJHEuH-RCE"}
 
 On the morning of Sunday, January 15th, 2023, my wife did a pregnancy test. The first one she'd ever done, and the result was an *incredibly* faint line indicating pregnant. We weren't sure whether to accept that it was true or if something just was off about this particular test. Accepting meant bringing on all the excitement and anxieties that hit knowing you're about to bring your first child to the world, the alternative was everything remaining the same.
 
@@ -19,7 +19,9 @@ A little over a week later, we attended the appointment. Nothing too eventful oc
 
 ![The first ultrasound photo of Babbyphim V1.](./image.png)
 
-{{% callout %}}At this point, Babbyphim was at 6 weeks, 6 days in gestation.{{% /callout %}}
+:::callout
+At this point, Babbyphim was at 6 weeks, 6 days in gestation.
+:::
 
 By this time, we got the insurance red-tape sorted out, so a proper prenatal care situation was on the horizon for us. We attended the ultrasound, which for both of us (certainly myself) was easily one of the best first experiences we've ever had. A baby was there! We did that! But, there was a hiccup. Babbyphim's heart rate was measuring at 84bpm. Of course, we didn't exactly know what that meant. What we were told was that it should be somewhere around 100bpm. We were quite ignorant of it all, but we knew we needed to get scheduled with a OB/GYN moving forward anyway. This just changed how urgently we needed to get in. We were still quite optimistic, in our ignorant bliss, but the doctor was fairly pensive about it, giving us her condolences.
 
@@ -29,13 +31,15 @@ But the following week, approx. 9 and a half weeks in gestation on February 21st
 
 As stoic as a family could be knowing their first child-to-be has reposed, we went back to the waiting room while we waited to speak with the doctor. In that time, we decided we would look up patrons and names for our reposed child, checking the saints who were commemorated around this time. I don't recall any of them particularly gleaning out in any sort of way, but my wife had stumbled upon St. Agathon, wonderworker of the Kiev Caves, commemorated the day prior. Not much is known of him (at least on the [OCA's hagiography](https://www.oca.org/saints/lives/2025/02/20/100570-venerable-agathon-wonderworker-of-the-kiev-caves)), but one of the few details is that he foretold of his own death. My wife thought it was fitting for Babbyphim, and Agathon carries a feminine variant, so we decided to name him Agathon.
 
-{{% callout %}}Agathon's gender was still unclear at this point, from the decision onward we decided to consider him male given the patron.{{% /callout %}}
+:::callout
+Agathon's gender was still unclear at this point, from the decision onward we decided to consider him male given the patron.
+:::
 
 We spoke with the doctor and opted for a medication-induced miscarriage that we were able to do at home, with misoprostol and mifepristone, something that we are thankful we were able to have available to us. We spent the rest of the day coping with what we had learned. I picked up the medication that evening.
 
-{{< gallery caption="A casket, made from some leftover vestment ribbon, a Celtic cross, and a tiny blank keepsake box from Michael's." >}}
-{{< gallery-row src1="./332554415_3349364998652765_5240635509697246699_n-2.jpg" src2="./332765905_725333432580556_8974313108322687218_n-2.jpg" >}}
-{{< /gallery >}}
+:::gallery{caption="A casket, made from some leftover vestment ribbon, a Celtic cross, and a tiny blank keepsake box from Michael's."}
+![](./332554415_3349364998652765_5240635509697246699_n-2.jpg) ![](./332765905_725333432580556_8974313108322687218_n-2.jpg)
+:::
 
 The following day, in the morning, my wife made a casket for our first child. Around noon, she took the medication. We didn't know how this would all work, so we spent the day on the bed. The experience for her was worse than labor for a fully-gestated child (of course, she had an epidural with Mary). She was cramping the entire day, with persistent contractions from 4pm onward, dealing with morning sickness twice. Some false alarms aside, at 8:49pm, the remains of Agathon, the firstfruits of our marriage, emerged. We placed his remains in the casket, and sat it on our icon corner with a candle lit for a couple days, when we had the miscarriage service done at church.
 
@@ -69,7 +73,9 @@ I don't know if I'll have a reasonable, in-person avenue of being truly vulnerab
 
 Maybe someday.
 
-{{% callout %}}Don't worry, my wife is aware of these struggles from the moment it started and has been very supportive through all of it.{{% /callout %}}
+:::callout
+Don't worry, my wife is aware of these struggles from the moment it started and has been very supportive through all of it.
+:::
 
 Anyway, I have no real conclusion to offer about all this. Miscarriage sucks, but suffering grief in isolation is even worse. If you know about a family going through miscarriage, be sure to give the dad a hug also, if only because I asked you to. Grief is different for everyone, some dadfriends I know have gone through miscarriages without much reaction at all—not out of apathy, but just from it simply feeling intangible in their minds, but for myself, well, you have the story.
 
