@@ -24,12 +24,12 @@
         "software engineering"
     ],
     "dependencies": {
-        "srplife-theme": "github:RdrSeraphim/srplife_theme#v6.1.0"
+        "srplife-theme": "https://codeload.github.com/RdrSeraphim/srplife_theme/tar.gz/refs/tags/v6.1.0"
     },
     "devDependencies": {
         "@astrojs/check": "^0.9.12",
         "@astrojs/mdx": "^8.2.1",
-        "astro": "^7.5.3",
+        "astro": "^7.5.4",
         "pagefind": "^1.6.0",
         "prettier": "^3.10.3",
         "prettier-plugin-toml": "^2.0.6",
