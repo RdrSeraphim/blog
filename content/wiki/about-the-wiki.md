@@ -20,11 +20,11 @@ Whereas [my journal](https://srp.life/on-the-keeping-of-a-journal/) exists for p
 
 So, my intention in usage is largely to establish my own form of reference material for others so that my blog entries might be a bit more vivid.
 
-As an example, I can easily reference a wiki page like the {{< wikiref "oca" >}}OCA{{< /wikiref >}}. This example in the source looks like:
+As an example, I can easily reference a wiki page like the [[oca|OCA]]. This example in the source looks like:
 ```markdown
-{{</* wikiref "oca" */>}}Orthodox Church in America{{</* /wikiref */>}}
+[[oca|Orthodox Church in America]]
 ```
 
-I can also do like `{{</* wikiref "oca" /*/>}}` and get {{< wikiref "oca" />}}.
+I can also do like `[[oca]]` and get [[oca]].
 
 These wikirefs are half [Hugo shortcode](https://github.com/RdrSeraphim/srplife_theme/blob/modern/layouts/_shortcodes/wikiref.html) and half [JavaScript](https://github.com/RdrSeraphim/srplife_theme/blob/modern/static/js/wikiref.js) for making sure the tooltips align properly.

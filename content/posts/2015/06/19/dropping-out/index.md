@@ -10,9 +10,9 @@ summary = 'On January 28th, I made a pretty big life-changing decision.'
 
 I decided to drop out.
 
-{{% callout emoji=💡 %}}
+:::callout{emoji="💡"}
 This post was written when I was 16 years old, you can do the math how long ago that was. As such, a lot of the writing style is representative of that. This post was actually edited to redact the expletives that I had used colloquially, as much as I endorse the idea of being true to myself at the time - I’d like to keep things professional.
-{{% /callout %}}
+:::
 
 I'll begin by providing some backstory. Around 5th grade I began making a decline in education. I wouldn't have things done and I wouldn't have things to turn in, which wasn't good. I somehow made it out of there but I'm not entirely sure how. Once I left elementary school and got into 6th grade, I had a bit of transition. I went from this content, calm person to someone almost excited for everything that was going on. Maybe it was because of me being excited to get older, or being accomplished, or just feeling a release from a lot of burdens I had during my childhood.
 

@@ -4,8 +4,9 @@ lastmod = 2025-09-23T03:12:18.000Z
 title = 'The Hermitage: Thursday and Friday'
 draft = false
 slug = 'the-hermitage-thursday-and-friday'
-t = ['Hermitage Trip 2024', 'Orthodoxy']
+t = ['Orthodoxy']
 summary = 'This post concludes the series chronicling my week-long personal retreat at a local hermitage. Thank you for following along!'
+series = ["Hermitage Trip 2024"]
 +++
 
 ### Day 5 - Thursday
@@ -41,9 +42,9 @@ I have been debating whether or not I want to go home sooner. This could be a te
 After discussing it with my wife, I’ll leave a day earlier, on Saturday morning. This way I get some time to transition between and I can get another night with the brothers. I plan on getting a group photo with them.
 ![A photo of the chapel converted to fit a liturgy.](./dbe99109-853f-4eb2-a71d-36fa544a0fe1_1008x756-jpeg.jpg)
 
-{{< gallery caption="The blessing of the barn!">}}
-{{< gallery-row src1="./744feb84-1035-4717-8906-44aed271f805_1008x756-jpeg.jpg" src2="./7d6887c1-c950-4f59-9b33-9f7aef776ee8_1008x756-jpeg.jpg" >}}
-{{< /gallery >}}
+:::gallery{caption="The blessing of the barn!"}
+![](./744feb84-1035-4717-8906-44aed271f805_1008x756-jpeg.jpg) ![](./7d6887c1-c950-4f59-9b33-9f7aef776ee8_1008x756-jpeg.jpg)
+:::
 
 ![Walking over to the guesthouse to have it blessed.](./3e6e26a8-8b90-484d-9d04-79eebcf942b3_1008x756-jpeg.jpg)
 

@@ -4,8 +4,9 @@ lastmod = 2025-09-23T03:12:35.000Z
 title = 'The Hermitage: Saturday and Sunday'
 draft = false
 slug = 'the-hermitage-saturday-and-sunday'
-t = ['Hermitage Trip 2024', 'Orthodoxy']
+t = ['Orthodoxy']
 summary = 'This post begins a series chronicling my week-long personal retreat at a local hermitage in the last week of January leading into February.'
+series = ["Hermitage Trip 2024"]
 +++
 
 ### Preface

@@ -3,9 +3,12 @@
     "description": "The musings of an Orthodox Christian reader and software engineer.",
     "demo": "https://srp.life",
     "version": "0.1.0",
+    "type": "module",
     "scripts": {
-        "dev": "hugo server --enableGitInfo --port 8787 --buildDrafts --disableFastRender",
-        "build": "hugo --enableGitInfo --minify"
+        "dev": "astro dev --port 8787",
+        "build": "astro build && npx pagefind --site dist",
+        "preview": "astro preview",
+        "check": "astro check"
     },
     "license": "UNLICENSED",
     "author": {
@@ -15,29 +18,27 @@
     },
     "keywords": [
         "blog",
-        "hugo",
+        "astro",
         "Orthodox Christianity",
         "choir",
         "software engineering"
     ],
+    "dependencies": {
+        "srplife-theme": "github:RdrSeraphim/srplife_theme#v6.0.1"
+    },
     "devDependencies": {
-        "autoprefixer": "^10.4.22",
-        "cssnano": "^7.1.2",
-        "lucide-static": "^1.24.0",
-        "node-addon-api": "^8.9.0",
-        "node-gyp": "^13.0.1",
-        "postcss": "^8.5.6",
-        "postcss-cli": "^11.0.1",
-        "postcss-import": "^16.1.1",
-        "postcss-nested": "^7.0.2",
-        "prettier": "^3.9.5",
+        "@astrojs/check": "^0.9.12",
+        "@astrojs/mdx": "^8.2.1",
+        "astro": "^7.5.3",
+        "pagefind": "^1.6.0",
+        "prettier": "^3.10.3",
         "prettier-plugin-toml": "^2.0.6",
-        "simple-icons": "^12.4.0",
-        "wrangler": "^4.110.0"
+        "sharp": "^0.35.6",
+        "typescript": "^5.9.3",
+        "wrangler": "^4.177.0"
     },
     "allowScripts": {
-        "esbuild@0.28.1": true,
-        "workerd@1.20260708.1": true,
-        "sharp@0.34.5": true
+        "esbuild@0.28.2": true,
+        "workerd@1.20261217.1": true
     }
 }

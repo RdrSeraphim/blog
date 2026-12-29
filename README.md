@@ -4,11 +4,12 @@ The musings of an Orthodox Christian reader and software engineer.
 
 ## Authoring
 
-- **New posts/pages**: `hugo new posts/YYYY/MM/DD/slug/index.md` or `hugo new pages/slug.md`. The archetypes in `archetypes/` (`posts.md`, `pages.md`, and a `default.md` fallback for any other section) fill in TOML front matter matching the fields used across existing content — title-cased title, slug, date/lastmod, `draft = true`, and empty `summary` (plus `t` for posts) placeholders.
-- **Preview**: `npm run dev` (`hugo server --enableGitInfo --port 8787 --buildDrafts --disableFastRender`) for a full, live-reloading themed preview in the browser. For in-terminal rendering, use an editor plugin like [render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)'s `:RenderMarkdown`.
+- **New posts/pages**: add Markdown files under `content/posts/YYYY/MM/DD/slug/index.md` or `content/pages/slug.md` (or scaffold with `blogcli`). The archetypes in `archetypes/` (`posts.md`, `pages.md`, and a `default.md` fallback) reflect the TOML front matter fields used across existing content — title-cased title, slug, date/lastmod, `draft = true`, and empty `summary` (plus `t` for posts) placeholders.
+- **Preview**: `npm run dev` (`astro dev --port 8787`) for a live-reloading preview in the browser (includes drafts with `[draft]` badges pinned to the top of lists). For in-terminal rendering, use an editor plugin like [render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)'s `:RenderMarkdown`.
+- **Build & check**: `npm run check` runs `astro check`; `npm run build` builds the static site to `dist/` and generates the Pagefind search index.
 - **Scaffolding, footnotes, front matter, and linting**: see [`blogcli`](https://github.com/RdrSeraphim/blogcli), a separate tool — its README has usage.
 
-Front matter across the site is **TOML (`+++`)** — matching `hugo.toml` and Hugo's own defaults. (The bulk of the content originally arrived as YAML from a Ghost migration; `blogcli frontmatter` converted it.)
+Front matter across the site is **TOML (`+++`)** (supported directly by `srplife-theme`). (The bulk of the content originally arrived as YAML from a Ghost migration; `blogcli frontmatter` converted it.)
 
 ## Content linting
 
