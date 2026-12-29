@@ -24,7 +24,7 @@
         "software engineering"
     ],
     "dependencies": {
-        "srplife-theme": "github:RdrSeraphim/srplife_theme#v6.0.2"
+        "srplife-theme": "github:RdrSeraphim/srplife_theme#v6.0.3"
     },
     "devDependencies": {
         "@astrojs/check": "^0.9.12",
