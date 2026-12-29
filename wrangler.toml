@@ -11,5 +11,11 @@ command = "npm run build"
 [vars]
 NODE_VERSION = "24"
 
-[previews.vars]
+[env.staging]
+name = "blog-staging"
+routes = [
+    { pattern = "staging.srp.life", custom_domain = true },
+]
+
+[env.staging.vars]
 NODE_VERSION = "24"
